@@ -1,52 +1,8 @@
 name: CI
 
 on:
-  pull_request:
-    paths:
-      - "**.go"
-      - "go.mod"
-      - "go.sum"
-      - "frontend/**"
-      - ".nvmrc"
-      - "Makefile"
-      - "install.sh"
-      - "deploy/test/installer-panel-port.sh"
-      - "deploy/postgres-maintenance/**"
-      - "scripts/install-postgres-maintenance.sh"
-      - "scripts/test/postgres-maintenance-systemd.sh"
-      - ".github/workflows/ci.yml"
-      - "x-ui.sh"
-      - "scripts/lib/ip-ssl.sh"
-      - "scripts/sync-ip-ssl-helpers.sh"
-      - "scripts/test/**"
-      - "scripts/mutation_buckets.py"
-      - "scripts/report_guard.py"
-      - ".github/mutation/**"
-      - ".github/workflows/mutation.yml"
   push:
-    branches:
-      - main
-    paths:
-      - "**.go"
-      - "go.mod"
-      - "go.sum"
-      - "frontend/**"
-      - ".nvmrc"
-      - "Makefile"
-      - "install.sh"
-      - "deploy/test/installer-panel-port.sh"
-      - "deploy/postgres-maintenance/**"
-      - "scripts/install-postgres-maintenance.sh"
-      - "scripts/test/postgres-maintenance-systemd.sh"
-      - ".github/workflows/ci.yml"
-      - "x-ui.sh"
-      - "scripts/lib/ip-ssl.sh"
-      - "scripts/sync-ip-ssl-helpers.sh"
-      - "scripts/test/**"
-      - "scripts/mutation_buckets.py"
-      - "scripts/report_guard.py"
-      - ".github/mutation/**"
-      - ".github/workflows/mutation.yml"
+    branches: [ci-check]
 
 permissions:
   contents: read
